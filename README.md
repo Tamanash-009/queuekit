@@ -3,6 +3,8 @@
 <h1 align="center">QueueKit</h1>
 <p align="center"><strong>A queue, without the roster.</strong><br>Anonymous tokens · Real service timestamps · Offline-capable help desk</p>
 
+**[Open the live demo →](https://queuekit-six.vercel.app/)** · No account required.
+
 ## Meet QueueKit
 
 QueueKit helps a small student society, workshop, or community help desk issue anonymous tokens and run distinct service queues, even where internet access is unreliable. It intentionally avoids personal attendee rosters, logins, SMS, or cross-device synchronization.
