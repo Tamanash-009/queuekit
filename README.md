@@ -1,19 +1,32 @@
-<p align="center"><img src="assets/mark.svg" alt="QueueKit original ticket mark" width="80"></p>
+# QueueKit
 
-<h1 align="center">QueueKit</h1>
-<p align="center"><strong>A queue, without the roster.</strong><br>Anonymous tokens · Real service timestamps · Offline-capable help desk</p>
+<img src="assets/mark.svg" width="80" alt="QueueKit ticket mark">
 
-**[Open the live demo →](https://queuekit-six.vercel.app/)** · No account required.
+**A queue, without the roster.** An anonymous browser-local service desk with real timestamps, a clear called-token display and aggregate reporting.
+
+**[Open the live app](https://queuekit-six.vercel.app/)** · No account required.
+
+## App preview
+
+![QueueKit operator desk with a fictional three-desk session](docs/preview-desktop.png)
+
+*Actual running application, using fictional anonymous tokens.*
 
 ## Meet QueueKit
 
 QueueKit helps a small student society, workshop, or community help desk issue anonymous tokens and run distinct service queues, even where internet access is unreliable. It intentionally avoids personal attendee rosters, logins, SMS, or cross-device synchronization.
 
-![QueueKit operator desk with a fictional three-desk session](docs/preview-desktop.png)
-
 ### What makes this useful?
 
 [QLess's product documentation](https://www.qless.com/products/) presents virtual queues, appointments and richer service metrics. [Waitwhile's queue management](https://waitwhile.com/solutions/queue-management-system/) emphasizes customer waitlists, remote updates and multi-service workflows. Those capabilities are helpful for larger installations. QueueKit takes a narrower approach: **a self-contained, browser-local operations desk with anonymous sequential tickets, strict transitions, transparent actual service times, and aggregate exports**. It neither replicates their hosted workflow nor claims to replace them.
+
+## Who it is for
+
+- Campus event volunteers managing multiple help desks or registration counters.
+- Workshop coordinators handling troubleshooting requests in arrival order.
+- Small community service teams operating one station where a roster or online queue service is unnecessary.
+
+**Typical use:** create named desks, issue an anonymous token as each guest arrives, call the next waiting token, mark service completed or no-show, then review aggregate counts and measured wait/service durations. The display helps people find their turn without publishing personal identities.
 
 ## Main workflows
 
